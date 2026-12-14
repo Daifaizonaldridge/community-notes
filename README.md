@@ -1,5 +1,9 @@
-This application will show my Full stack software developement skills and capabilities. The scenario is im making a community notes software application for a startup (yeah pretty interesting).
+# Community Notes
 
-My name is Faizon and i hope you enjoy this application.
+Full-stack community notes application built to demonstrate end-to-end product development: authenticated note workflows, a REST API with structured error handling, and Redis-backed rate limiting and async tasks.
 
-Here is the link https://mernapp-yr48.onrender.com/
+**Stack:** React, Vite, Node.js, Express.js, MongoDB/Mongoose, Redis (Upstash)
+
+**Live:** https://mernapp-yr48.onrender.com/
+
+**Highlights:** REST API design · rate limiting · async task handling · deployed end to end
