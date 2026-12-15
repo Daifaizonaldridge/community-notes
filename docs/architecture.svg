@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-label="Community Notes architecture diagram">
+  <rect width="960" height="300" fill="#0f172a"/>
+  <text x="480" y="42" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="bold" fill="#f8fafc">Community Notes architecture</text>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <rect x="40" y="110" width="180" height="90" rx="14" fill="#164e63"/>
+    <text x="130" y="145" font-size="20" font-weight="bold" fill="#ecfeff">React + Vite</text>
+    <text x="130" y="172" font-size="14" fill="#a5f3fc">Frontend UI</text>
+    <rect x="300" y="110" width="200" height="90" rx="14" fill="#14532d"/>
+    <text x="400" y="145" font-size="20" font-weight="bold" fill="#f0fdf4">Express API</text>
+    <text x="400" y="172" font-size="14" fill="#bbf7d0">/api/notes CRUD</text>
+    <rect x="580" y="70" width="180" height="80" rx="14" fill="#713f12"/>
+    <text x="670" y="103" font-size="19" font-weight="bold" fill="#fefce8">MongoDB</text>
+    <text x="670" y="128" font-size="14" fill="#fde68a">Mongoose notes</text>
+    <rect x="580" y="180" width="180" height="80" rx="14" fill="#581c87"/>
+    <text x="670" y="213" font-size="19" font-weight="bold" fill="#faf5ff">Upstash Redis</text>
+    <text x="670" y="238" font-size="14" fill="#e9d5ff">Rate limiting</text>
+    <rect x="810" y="110" width="120" height="90" rx="14" fill="#334155"/>
+    <text x="870" y="145" font-size="18" font-weight="bold" fill="#f8fafc">Render</text>
+    <text x="870" y="172" font-size="14" fill="#cbd5e1">Deployed</text>
+  </g>
+  <g stroke="#e2e8f0" stroke-width="3" fill="none" marker-end="url(#arrow)">
+    <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#e2e8f0"/></marker></defs>
+    <path d="M220 155 H292"/>
+    <path d="M500 135 C540 120 545 115 572 112"/>
+    <path d="M500 180 C540 200 545 210 572 218"/>
+    <path d="M760 155 H802"/>
+  </g>
+  <text x="480" y="282" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#94a3b8">Vitest + supertest API tests run in GitHub Actions on every push and pull request.</text>
+</svg>
